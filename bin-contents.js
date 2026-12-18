@@ -594,7 +594,7 @@ const binContentsData = {
   "PKRM": {
     "cropCode": "UNKNOWN",
     "cropName": "Unchecked Lot",
-    "year": "202x",
+    "year": "2022",
     "unit": "Seed Storage",
     "prac": "Treated",
     "currentBu": 390,
