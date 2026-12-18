@@ -445,7 +445,7 @@ const binContentsData = {
   "SR18": {
     "cropCode": "WW",
     "cropName": "Winter Wheat",
-    "year": 2025,
+    "year": "2025-6",
     "unit": "-",
     "prac": "Irrigated",
     "currentBu": 6900,
